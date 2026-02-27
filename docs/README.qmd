@@ -3,6 +3,7 @@ title: "SellmeierEqn"
 format: gfm
 execute:
   output: true
+engine: julia
 ---
 
 [![Build Status](https://github.com/stakahama/SellmeierEqn.jl/actions/workflows/CI.yml/badge.svg?branch=main)](https://github.com/stakahama/SellmeierEqn.jl/actions/workflows/CI.yml?query=branch%3Amain)
@@ -15,11 +16,19 @@ This package encodes the Sellmeier equation and parameters to estimate the refac
 ## Install
 
 ``` julia
+#| eval: false
 using Pkg
 Pkg.add(url = "https://github.com/stakahama/SellmeierEqn.jl")
 ```
 
 ## Example usage
+
+```{julia}
+#| echo: false
+#| output: false
+using Pkg
+Pkg.activate(".")
+```
 
 ```{julia}
 #| output: false

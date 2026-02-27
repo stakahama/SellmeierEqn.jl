@@ -1,8 +1,7 @@
 # SellmeierEqn
 
 
-[![Build
-Status](https://github.com/stakahama/SellmeierEqn.jl/actions/workflows/CI.yml/badge.svg?branch=main)](https://github.com/stakahama/SellmeierEqn.jl/actions/workflows/CI.yml?query=branch%3Amain)
+[![](https://github.com/stakahama/SellmeierEqn.jl/actions/workflows/CI.yml/badge.svg?branch=main)](https://github.com/stakahama/SellmeierEqn.jl/actions/workflows/CI.yml?query=branch%3Amain)
 
 This package encodes the Sellmeier equation and parameters to estimate
 the refactive index of crystals. Sources:
@@ -16,6 +15,7 @@ the refactive index of crystals. Sources:
 ## Install
 
 ``` julia
+#| eval: false
 using Pkg
 Pkg.add(url = "https://github.com/stakahama/SellmeierEqn.jl")
 ```
@@ -52,7 +52,7 @@ n = refidx(1e4 ./ ν, :ZnSe)
 plot(ν, n, xflip=true, legend=false, size=(400, 250))
 ```
 
-![](README_files/figure-commonmark/cell-5-output-1.svg)
+![](README_files/figure-commonmark/cell-6-output-1.svg)
 
 The two below return the same value.
 
@@ -95,7 +95,7 @@ MATERIAL[:SiO2]
 MATERIAL[:LiB3O5]
 ```
 
-    Parameters((nx = Equation{SellmeierEqn.var"#1#4"}(SellmeierEqn.var"#1#4"()), ny = Equation{SellmeierEqn.var"#2#5"}(SellmeierEqn.var"#2#5"()), nz = Equation{SellmeierEqn.var"#3#6"}(SellmeierEqn.var"#3#6"())), Bounds(0.29, 1.06))
+    Parameters((nx = Equation{SellmeierEqn.var"#4#5"}(SellmeierEqn.var"#4#5"()), ny = Equation{SellmeierEqn.var"#6#7"}(SellmeierEqn.var"#6#7"()), nz = Equation{SellmeierEqn.var"#8#9"}(SellmeierEqn.var"#8#9"())), Bounds(0.29, 1.06))
 
 ## Related packages
 
